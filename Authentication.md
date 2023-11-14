@@ -1,3 +1,5 @@
+The following constants has been used by the realmlist (auth) server.
+
 ### Client versions
 
 Build Version | Client Patch
