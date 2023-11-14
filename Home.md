@@ -1,1 +1,1 @@
-Welcome to the summit wiki!
+Welcome to the **summit** wiki!
