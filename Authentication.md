@@ -15,6 +15,31 @@ Build Version | Client Patch
 11723 | 3.3.3a
 12340 | 3.3.5a
 
+### Realm Icon
+
+Icon | Type
+-- | --
+0 | Normal
+1 | PvP
+4 | Normal
+6 | RP
+8 | RP PvP
+
+
+### Realm Flags
+
+Flag | Hex value | Description
+-- | -- | --
+0 | 0x0 | None
+1 | 0x1 | Invalid
+2 | 0x2 | Offline
+4 | 0x4 | SpecifyBuild
+8 | 0x8 | Medium
+16 | 0xF | Medium
+32 | 0x10 | New Players
+64 | 0x20 | Recommended
+128 | 0x40 | Full
+
 
 ### Timezones
 
